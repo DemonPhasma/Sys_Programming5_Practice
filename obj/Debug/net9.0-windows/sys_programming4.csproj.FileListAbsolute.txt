@@ -1,0 +1,62 @@
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4_MarkupCompile.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4_MarkupCompile.lref
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.exe
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.deps.json
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.runtimeconfig.json
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.g.resources
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.AssemblyInfoInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.AssemblyInfo.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.csproj.CoreCompileInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\refint\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.genruntimeconfig.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\sys_programming4\obj\Debug\net9.0-windows\ref\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.exe
+C:\Users\Denis\Documents\projects C#\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.deps.json
+C:\Users\Denis\Documents\projects C#\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.runtimeconfig.json
+C:\Users\Denis\Documents\projects C#\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\bin\Debug\net9.0-windows\sys_programming4.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4_MarkupCompile.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4_MarkupCompile.lref
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.g.resources
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.AssemblyInfoInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.AssemblyInfo.cs
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.csproj.CoreCompileInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\refint\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.genruntimeconfig.cache
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\ref\sys_programming4.dll
+C:\Users\Denis\Documents\projects C#\sys_programming4\obj\Debug\net9.0-windows\sys_programming4.sourcelink.json
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\bin\Debug\net9.0-windows\sys_programming4.exe
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\bin\Debug\net9.0-windows\sys_programming4.deps.json
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\bin\Debug\net9.0-windows\sys_programming4.runtimeconfig.json
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\bin\Debug\net9.0-windows\sys_programming4.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\bin\Debug\net9.0-windows\sys_programming4.pdb
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4_MarkupCompile.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4_MarkupCompile.lref
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.g.resources
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.AssemblyInfoInputs.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.AssemblyInfo.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.csproj.CoreCompileInputs.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.sourcelink.json
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\refint\sys_programming4.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.pdb
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\sys_programming4.genruntimeconfig.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming5_Practice\obj\Debug\net9.0-windows\ref\sys_programming4.dll
